@@ -1,1 +1,1 @@
-video link: [Chibot](https://www.bilibili.com/video/BV1TE411o7dY?spm_id_from=333.999.0.0)
+video link: [Chibot](https://www.bilibili.com/video/BV1TE411o7dY)
