@@ -12,8 +12,8 @@ My Revision: 这个项目从名义上是失败的，因为他并没有得到导�
 我在这个项目中，开始尝试从玩法推导美术风格，并且给予核心玩法规则进行体系化的设计
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/PPT1.PNG)
 
-![](https://github.com/kotomineshiki/Portfolio/Chibot/Image/PPT2.PNG)
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/PPT2.PNG)
 
-![](https://github.com/kotomineshiki/Portfolio/Chibot/Image/PPT3.PNG)
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/PPT3.PNG)
 
-![](https://github.com/kotomineshiki/Portfolio/Chibot/Image/PPT4.PNG)
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/PPT4.PNG)
