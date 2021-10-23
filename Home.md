@@ -7,8 +7,9 @@ Welcome to the Portfolio
 
 [Safety Rope](https://github.com/kotomineshiki/Portfolio/wiki/Safety-Rope)
 
-
 [Chibot](https://github.com/kotomineshiki/Portfolio/wiki/Chibot)
+
+[SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
 
 
 ## Some failed try:
