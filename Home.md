@@ -11,5 +11,6 @@ Welcome to the Portfolio
 
 [SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
 
+[Gravitational Force](https://github.com/kotomineshiki/Portfolio/wiki/Gravitational-Force)
 
 ## Some failed try:
