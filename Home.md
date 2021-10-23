@@ -8,4 +8,7 @@ Welcome to the Portfolio
 [Safety Rope](https://github.com/kotomineshiki/Portfolio/wiki/Safety-Rope)
 
 
+[Chibot](https://github.com/kotomineshiki/Portfolio/wiki/Chibot)
+
+
 ## Some failed try:
