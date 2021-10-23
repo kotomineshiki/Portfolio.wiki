@@ -1,11 +1,11 @@
 Welcome to the Portfolio
 
-My Best Work:
+## My Best Work:
 [Hunt Beneath the Fog](https://github.com/kotomineshiki/Portfolio/wiki/Hunt-Beneath-the-Fog)
 
-Other Proud work:
+## Other Proud work:
 
 [Safety Rope](https://github.com/kotomineshiki/Portfolio/wiki/Safety-Rope)
 
 
-Some failed try:
+## Some failed try:
