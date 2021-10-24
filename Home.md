@@ -21,7 +21,7 @@ Welcome to the Portfolio
 
 ### Gravitational Force(2019)
 [Gravitational Force](https://github.com/kotomineshiki/Portfolio/wiki/Gravitational-Force)
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/introduction.png)
 ### SplitingKanji(2018)
 [SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
 
