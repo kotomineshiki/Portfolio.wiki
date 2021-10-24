@@ -4,7 +4,7 @@ Welcome to the Portfolio
 ### Hunt Beneath the Fog
 [Hunt Beneath the Fog](https://github.com/kotomineshiki/Portfolio/wiki/Hunt-Beneath-the-Fog)
 
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/Nancy_win_0.png)
 
 
 ## Other Proud work:
