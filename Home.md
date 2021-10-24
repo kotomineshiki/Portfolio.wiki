@@ -7,7 +7,7 @@ Welcome to the Portfolio
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/Nancy_win_0.png)
 
 
-## Other Proud work:
+## Other Proud Work:
 
 ### Safety Rope(2019)
 
