@@ -1,7 +1,8 @@
 ## Introduction
 
 ## PlayThroughVideoLinks
-
+Video link: [Chibot](https://www.bilibili.com/video/BV1TE411o7dY)
+Files link: [Download](https://www.bilibili.com/video/BV1TE411o7dY)
 ## Gameplay Summary
 
 
@@ -10,9 +11,9 @@
 
 ## Review 
 
-Video link: [Chibot](https://www.bilibili.com/video/BV1TE411o7dY)
 
-Files link: [Download](https://www.bilibili.com/video/BV1TE411o7dY)
+
+
 
 
 Concept: Use the movement of your body to solve the problem of motion sickness of VR.
