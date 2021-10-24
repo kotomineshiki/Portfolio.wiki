@@ -1,7 +1,7 @@
 Welcome to the Portfolio
 
 ## My Best Work:
-### Hunt Beneath the Fog
+### Hunt Beneath the Fog(2020)
 [Hunt Beneath the Fog](https://github.com/kotomineshiki/Portfolio/wiki/Hunt-Beneath-the-Fog)
 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/Nancy_win_0.png)
@@ -9,14 +9,15 @@ Welcome to the Portfolio
 
 ## Other Proud work:
 
-### Safety Rope
+### Safety Rope(2019)
 
 [Safety Rope](https://github.com/kotomineshiki/Portfolio/wiki/Safety-Rope)
-### Chibot
+### Chibot(2019)
 [Chibot](https://github.com/kotomineshiki/Portfolio/wiki/Chibot)
-### SplitingKanji
-[SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
-### Gravitational Force
+### Gravitational Force(2019)
 [Gravitational Force](https://github.com/kotomineshiki/Portfolio/wiki/Gravitational-Force)
+
+### SplitingKanji(2018)
+[SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
 
 ## Some failed try:
