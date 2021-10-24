@@ -1,10 +1,23 @@
 ## Introduction
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/Nancy_win_0.png)
-
+This is my best work.
 ## Gameplay Summary
+
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/1GameplayInstruction_en.png)
 
 ## PlayThroughVideoLinks
 
 ## Design Procedure
-
+### Where comes the idea
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/3where%20comes%20the%20idea.gif)
+### Skill Design
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/4SkillDesign.PNG)
+### Level Design
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/5LevelDesign.PNG)
+### Art Style Solution
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/6ArtSolution.PNG)
+### UI Solution
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/7UISolution.PNG)
+### Value Design
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/8ValueDesign.png)
 ## Review 
