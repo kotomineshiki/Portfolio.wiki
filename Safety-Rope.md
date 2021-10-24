@@ -1,19 +1,20 @@
 Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
 
-<iframe height=498 width=510 src="https://www.bilibili.com/video/BV1Ht411t7rM">
-
-<video src="http://v2v.cc/~j/theora_testsuite/320x240.ogg" controls>
-  你的浏览器不支持 <code>video</code> 标签。
-</video>
 ## Introduction
 
 ## PlayThroughVideoLinks
 
 ## Gameplay Summary
 
-
-
 ## Design Procedure
+### Background
+![](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Image/1.PNG)
+### Imitating Zelda
+
+![](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Image/2.PNG)
+
+### Puzzles & Tasks
+![](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Image/3.PNG)
 
 ## Review 
 
