@@ -1,8 +1,10 @@
-Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
+
 
 ## Introduction
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Image/ggjfeature.png)
 ## PlayThroughVideoLinks
+
+Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
 
 ## Gameplay Summary
 
