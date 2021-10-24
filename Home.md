@@ -17,6 +17,8 @@ Welcome to the Portfolio
 
 ### Chibot(2019)
 [Chibot](https://github.com/kotomineshiki/Portfolio/wiki/Chibot)
+![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/start.jpg)
+
 ### Gravitational Force(2019)
 [Gravitational Force](https://github.com/kotomineshiki/Portfolio/wiki/Gravitational-Force)
 
