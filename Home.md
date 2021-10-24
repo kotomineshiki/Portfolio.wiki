@@ -3,6 +3,9 @@ Welcome to the Portfolio
 ## My Best Work:
 [Hunt Beneath the Fog](https://github.com/kotomineshiki/Portfolio/wiki/Hunt-Beneath-the-Fog)
 
+<iframe src="http://player.bilibili.com/player.html?aid=24931813&cid=42084760&page=1" scrolling="no" width="800px" height="600px" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
+
+
 ## Other Proud work:
 
 [Safety Rope](https://github.com/kotomineshiki/Portfolio/wiki/Safety-Rope)
