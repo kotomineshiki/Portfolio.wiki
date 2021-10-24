@@ -25,4 +25,6 @@ Welcome to the Portfolio
 ### SplitingKanji(2018)
 [SplitingKanji](https://github.com/kotomineshiki/Portfolio/wiki/Spliting-Kanji)
 
+![](https://github.com/kotomineshiki/Portfolio/blob/main/SplitingKanji/Entrance.jpg)
+
 ## Some failed try:
