@@ -1,10 +1,12 @@
 Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
 
 ## Introduction
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Image/ggjfeature.png)
 ## PlayThroughVideoLinks
 
 ## Gameplay Summary
+
+Brief Gameplay: two player controll the characters in a top down viewpoint, and they are connected by a safety Rope. They can only move forward in radical so that they cannot go backward by theirselves. One can only 'backspace' by other player pulling him. 
 
 ## Design Procedure
 ### Background
@@ -19,4 +21,3 @@ Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
 ## Review 
 
 
-Brief Gameplay: two player controll the characters in a top down viewpoint, and they are connected by a safety Rope. They can only move forward in radical so that they cannot go backward by theirselves. One can only 'backspace' by other player pulling him. 
