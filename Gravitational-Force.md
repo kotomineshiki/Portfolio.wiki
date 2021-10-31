@@ -17,19 +17,19 @@ Download Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT
 
 * Space station![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Station.png): space ship need to pass it within the time limit
 
-* Blue Space station：space ship need to pass it as the final space station.
+* Blue Space station![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/BlueStation.png)：space ship need to pass it as the final space station.
 
-* Yellow Space station: Space Station that can only pass one spaceship, When one spaceship passed, it will close and turn red.
+* Yellow Space station![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/YellowStation.png): Space Station that can only pass one spaceship, When one spaceship passed, it will close and turn red.
 
-* Red Star:Press F to activate its gravitational force. if there are 2 red stars, they will be activated at the same time.
+* Red Star![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/RedStar.png):Press F to activate its gravitational force. if there are 2 red stars, they will be activated at the same time.
 
-* Blue Star: Press J to activate another gravitational force.
+* Blue Star![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/BlueStar.png): Press J to activate another gravitational force.
 
-* Black Hole: Black hole will provide a strong consistant gravitational force once created
+* Black Hole![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/BlackHole.png): Black hole will provide a strong consistant gravitational force once created
 
-* SpaceShipEmitter: Emit spaceship with a same time interval.
+* SpaceShipEmitter![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/SpaceShipEmitter.png): Emit spaceship with a same time interval.
 
-* ShineStar: you need to avoid collision between the spaceship with stars. Stars are not influenced by gravitational force
+* ShineStar![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/ShineStar.png): you need to avoid collision between the spaceship with stars. Stars are not influenced by gravitational force
 
 ### Type 1: Press F to activate gravitational force
 player control the switch gravitational force to let the spaceship pass each space station before time count to zero.
