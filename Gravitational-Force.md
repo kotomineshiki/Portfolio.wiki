@@ -29,23 +29,29 @@ Download Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT
 player control the switch gravitational force to let the spaceship pass each space station before time count to zero.
 #### Puzzle 1
 
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle1.png)
+
 #### Puzzle 2
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle2.png)
 #### Puzzle 3 
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle3.png)
 #### Puzzle 4
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle4.png)
 #### Puzzle 5
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle5.png)
 #### Puzzle 6
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle6.png)
 #### Puzzle 7 
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle7.png)
 #### Puzzle 8
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle8.png)
 #### Puzzle 9
-
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle9.png)
 ### Type 2: Place Blackhole to change the path
 
 ### Type 3: Controling the force to avoid hitting the stars
+
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Type3.png)
 
 ## Expressions 
 
