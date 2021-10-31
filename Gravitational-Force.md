@@ -45,10 +45,9 @@ player control the switch gravitational force to let the spaceship pass each spa
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle7.png)
 #### Puzzle 8
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle8.png)
-#### Puzzle 9
-![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle9.png)
-### Type 2: Place Blackhole to change the path
 
+### Type 2: Place Blackhole to change the path
+![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle9.png)
 ### Type 3: Controling the force to avoid hitting the stars
 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Type3.png)
