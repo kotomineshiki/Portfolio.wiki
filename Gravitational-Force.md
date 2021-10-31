@@ -15,15 +15,21 @@ Download Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT
 ## Puzzle and Gameplay
 ### Gameplay elements:
 
-* Space station: space ship need to pass it within the time limit
-
-* Yellow Space station: Space Station that can only pass one spaceship, When one spaceship passed, it will close and turn red.
+* Space station![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Station.png): space ship need to pass it within the time limit
 
 * Blue Space station：space ship need to pass it as the final space station.
 
+* Yellow Space station: Space Station that can only pass one spaceship, When one spaceship passed, it will close and turn red.
+
+* Red Star:Press F to activate its gravitational force. if there are 2 red stars, they will be activated at the same time.
+
+* Blue Star: Press J to activate another gravitational force.
+
 * Black Hole: Black hole will provide a strong consistant gravitational force once created
 
-* Stars: you need to avoid collision between the spaceship with stars. Stars are not influenced by gravitational force
+* SpaceShipEmitter: Emit spaceship with a same time interval.
+
+* ShineStar: you need to avoid collision between the spaceship with stars. Stars are not influenced by gravitational force
 
 ### Type 1: Press F to activate gravitational force
 player control the switch gravitational force to let the spaceship pass each space station before time count to zero.
