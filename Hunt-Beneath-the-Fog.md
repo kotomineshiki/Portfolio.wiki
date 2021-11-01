@@ -1,6 +1,6 @@
 ## Introduction
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/Nancy_win_0.png)
-This is my best work.
+This is my best work.It was made for Netease's freshman training courses, which won a final award. Basically it is a brawl-star like io game with a gameplay of vision detecting. It is designed to create a dark forest experience.
 ## Gameplay Summary
 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/1GameplayInstruction_en.png)
