@@ -75,8 +75,9 @@ in the second level, you need to place the black holes at a good timing to lead 
 you need to control the force and lead the spaceship to pass the stations. You should also avoid hitting the stars.
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Type3.png)
 
-## Expressions 
+## Expressions Urika 
 
-### combining with music
-
+### BGM & Sound Effect
+Universe always gives me an impression of vast and lonely, therefore I choose piano as the background music. Then I choose to use the single piano key as the interactive sound effect and give them specific order. 
+As a result the sound effect combine perfectly with bgm and create a 'Concert of Stars'feeling.
 ## Review 
