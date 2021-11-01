@@ -24,3 +24,6 @@ Files link: [Download](https://www.bilibili.com/video/BV1TE411o7dY)
 
 这个项目从名义上是失败的，因为他并没有得到导师和评委的赏识，但是我却从中发现了一些奇特的事情：当我把他给某些节奏地牢爱好者测试的时候，我发现他们会给出远超过其他玩家的评价（实际上，大多数玩家不认同一边进行RPG即时操作，一边进行节拍辨别的玩法）。同时网易内部有一个项目组和我这个玩法非常像，但是总监也认为玩家做不到边辨认节奏边攻击。后来Bullet Per Minute 上线了，成绩对于独立游戏来说很好。我终于意识到，游戏天然是满足不了所有玩家的，这也是所谓indie的含义：人群中的一部分人会对玩法有特别高的接受度，但是你不能指望随便抓来一个玩家对游戏的评价会很好。实际上这也是UE测试的理论指导基础：越泛玩家评分越低。
 我在这个项目中，开始尝试从玩法推导美术风格，并且给予核心玩法规则进行体系化的设计
+
+After finishing the game, I notice some game similar to chibot.
+[BPM: Bullet Per Minute](https://www.bilibili.com/video/BV1cZ4y1K7Ap)
