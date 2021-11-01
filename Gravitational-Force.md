@@ -25,6 +25,7 @@ Download Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT
 
 * Blue Star![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/BlueStar.png): Press J to activate another gravitational force.
 
+* DarkMatter![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/DarkMatter.png): An area that will destroy the spaceship.you need to avoid collide with it
 * Black Hole![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/BlackHole.png): Black hole will provide a strong consistant gravitational force once created
 
 * SpaceShipEmitter![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/SpaceShipEmitter.png): Emit spaceship with a same time interval.
@@ -36,26 +37,42 @@ player control the switch gravitational force to let the spaceship pass each spa
 #### Puzzle 1
 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle1.png)
-
+press F to activate the force and make the spaceship in the correct orbit.
 #### Puzzle 2
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle2.png)
+try to make the spaceship to fly back to the blue space station.
+
 #### Puzzle 3 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle3.png)
+
+activate at an accurate time to avoid collision with dark matter.
+
 #### Puzzle 4
+
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle4.png)
+planing a route to arrive at the final destiny. you may use another planet's force to change the orbit
 #### Puzzle 5
+
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle5.png)
+
+a black hole will provide continuous force, and you need to take it into consideration in planing the route.
+
 #### Puzzle 6
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle6.png)
+you need to find a good timing that can let one space ship fly into the yellow station, while let another space ship arrive another
 #### Puzzle 7 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle7.png)
+
 #### Puzzle 8
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle8.png)
 
 ### Type 2: Place Blackhole to change the path
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/puzzle9.png)
-### Type 3: Controling the force to avoid hitting the stars
+you need to place the black hole at a good place, to bend the trace and lead the spaceships to the station.
+in the second level, you need to place the black holes at a good timing to lead them to diffent path.
 
+### Type 3: Controling the force to avoid hitting the stars
+you need to control the force and lead the spaceship to pass the stations. You should also avoid hitting the stars.
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/GravitationalForce/Type3.png)
 
 ## Expressions 
