@@ -21,3 +21,5 @@ This is my best work.It was made for Netease's freshman training courses, which 
 ### Value Design
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/8ValueDesign.png)
 ## Review 
+After finishing the game, I noticed some other game with similar gameplay.
+[https://www.taptap.com/app/215543](https://www.taptap.com/app/215543)
