@@ -21,5 +21,7 @@ This is my best work.It was made for Netease's freshman training courses, which 
 ### Value Design
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Beneath_the_Fog/Images/8ValueDesign.png)
 ## Review 
+In this project, I completely understand what systematical design is. I try to structure my design in a logical way and therefore get a good result. Not only will the player understand rules better through systematical design, but the world will be more lively because the world are inner-connected.
+
 After finishing the game, I noticed some other game with similar gameplay.
 [https://www.taptap.com/app/215543](https://www.taptap.com/app/215543)
