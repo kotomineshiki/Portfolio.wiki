@@ -1,7 +1,3 @@
-
-
-
-
 ## Introduction
 
 This is a Real-time combating game made for 2018'Perfect world' GameJam. The topic of Game Jam is '烎' 
@@ -19,7 +15,13 @@ Files link: [Download](https://www.bilibili.com/video/BV1UW411P7Mh)
 
 ## Gameplay Summary
 
+* In the game, you need to select two characters which can combine together and create a new character.
+* The combined character refer to different skills which is related to their actual meaning. For example'口'+'口'='回'， and'回'mean recover in chinese, so this skill will recover your hp.
+* the enemy will attack you occasionally, and your character bar will be covered and you cannot select the covered character.
 
+## Other setting
+* the enemy is wrongly written character
+* the boss is a traditional complicated charcter in chinese, which have many components.
 
 ## Design Procedure
 
