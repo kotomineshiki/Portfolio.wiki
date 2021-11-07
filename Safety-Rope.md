@@ -7,6 +7,7 @@ Safety Rope is a puzzle solving game made for GGJ2019. In the game, the two play
 ## PlayThroughVideoLinks
 
 Video Link: [Safety Rope](https://www.bilibili.com/video/BV1Ht411t7rM)
+Download Link: [download](https://github.com/kotomineshiki/Portfolio/blob/main/SafetyRope/Download/GG2019EXE.zip)
 
 ## Gameplay Summary
 
