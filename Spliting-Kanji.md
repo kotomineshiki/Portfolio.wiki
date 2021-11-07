@@ -11,7 +11,7 @@ Therefore, the core gameplay is to choose several simple character as components
 ## PlayThroughVideoLinks
 
 video link: [Spliting Kanji](https://www.bilibili.com/video/BV1UW411P7Mh)
-Files link: [Download](https://www.bilibili.com/video/BV1UW411P7Mh)
+Files link: [Download](https://github.com/kotomineshiki/Portfolio/blob/main/SplitingKanji/Download/SplitingKanji.rar)
 
 ## Gameplay Summary
 
