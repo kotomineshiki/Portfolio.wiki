@@ -8,7 +8,7 @@ this is a puzzle-solving game about gravitational force. Players use gravitation
 ## PlayThroughVideoLinks
 Video Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT)
 
-Download Link: [Gravitational Force](https://www.bilibili.com/video/BV1pJ41197qT)
+Download Link: [Gravitational Force](https://github.com/kotomineshiki/Portfolio/tree/main/GravitationalForce/Download)
 
 (can only run on 60hz screen, otherwise the tick will double and frames are accelerated)
 
