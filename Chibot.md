@@ -4,7 +4,7 @@ Concept: Use the movement of your body to solve the problem of motion sickness o
 ## PlayThroughVideoLinks
 Video link: [Chibot](https://www.bilibili.com/video/BV1TE411o7dY)
 
-Files link: [Download](https://www.bilibili.com/video/BV1TE411o7dY)
+Files link: [Download](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Download/Exe.rar)
 ## Gameplay Summary
 
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/Chibot/Image/PPT3.PNG)
