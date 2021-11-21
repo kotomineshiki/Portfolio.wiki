@@ -1,13 +1,6 @@
-Video Link :[Qing's Conqueer](https://www.bilibili.com/video/BV1ms41137D)
+Video Link :[Qing's Conqueer](https://www.bilibili.com/video/BV1ms41137Dr)
 
 ## Introduction
-
-## PlayThroughVideoLinks
-
-## Gameplay Summary
-
-
-
-## Design Procedure
-
+The game is trying to imitate total war's RTS gameplay.
 ## Review 
+in this game I completely failed to constuct a systemized ruleset and at that time I know little about how to organize the data. 
