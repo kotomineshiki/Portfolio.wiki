@@ -28,3 +28,6 @@ Welcome to the Portfolio
 ![](https://github.com/kotomineshiki/Portfolio/blob/main/SplitingKanji/Entrance.jpg)
 
 ## Some failed try:
+
+### Qing's conqueer
+[Qing's Conqueer](https://github.com/kotomineshiki/Portfolio/wiki/Qing's-Conqueer)
