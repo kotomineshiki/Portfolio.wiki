@@ -1,1 +1,1 @@
-s
+[pdf ](https://github.com/kotomineshiki/Portfolio/blob/main/docs/3.%20%E4%B8%80%E9%A1%B5%E8%AF%84%E8%AE%BA%E5%88%86%E6%9E%90.pdf)
